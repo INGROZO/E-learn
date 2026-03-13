@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-Learn</title>
+    <link href="commonstyle.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+<style>
+/* --- Global (Add to your existing commonstyle.css) --- */
+:root {
+  --bg-color: #fbff00; /* Light gray page */
+  --ink-color: #000000;
+  --accent-orange: #ff0040; /* Safety Orange */
+  --shadow-blue: #0000ff; /* Electric Blue */
+  --highlight-yellow: #f1ff00; /* Acid Yellow */
+}
+
+body {
+  background-color: var(--bg-color);
+  background-image: radial-gradient(var(--ink-color) 1.2px, transparent 1px);
+  background-size: 20px 20px; /* Subtle dot-grid paper */
+  font-family: 'Helvetica Neue', Arial, sans-serif;
+  color: var(--ink-color);
+
+}
+
+/* --- Container (New Wrapper) --- */
+/* Add a div around your existing content and call it 'content-container' */
+.content-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* Centers the content box horizontally */
+  max-width: 1200px; /* Overall page width limit */
+  margin: 0 auto;
+}
+
+/* --- Headings (Centering) --- */
+h2 {
+  text-align: center;
+  width: 100%;
+}
+
+h2 b {
+  font-size: 2.5rem;
+  text-transform: uppercase;
+  background-color:#ff0040;
+  color: #fff;
+  padding: 10px 25px;
+  display: inline-block;
+  border: 4px solid var(--ink-color);
+}
+
+h4 {
+  font-weight: normal;
+  line-height: 1.6;
+}
+
+/* --- The Content Box (Small and High-Shadow) --- */
+.text-body-secondary {
+  display: block;
+  background-color: #ffffff;
+  border: 4px solid var(--ink-color);
+  
+  /* Centering and Scaling */
+  width: 100%; /* Standard behavior */
+  max-width: 1650px; /* The "Small" constraint - keeps it tight */
+  margin: 20px auto; /* Centered in the content flow */
+  
+  /* Padding and Line Height */
+  padding: 50px 60px; /* Generous inside space */
+  line-height: 1.8;
+  color: var(--ink-color) !important; /* Overriding secondary color */
+
+  /* The Aggressive Box Shadow */
+  box-shadow: 20px 20px 0px var(--shadow-blue); /* Massive, solid Electric Blue shadow */
+  
+  /* Transitions (Optional, adds a "pop" effect) */
+  transition: all 0.2s ease;
+}
+
+/* Optional: Slight shadow interaction on hover */
+.text-body-secondary:hover {
+  transform: translate(-4px, -4px);
+  box-shadow: 24px 24px 0px var(--shadow-blue);
+}
+
+/* --- Internal List Styling --- */
+/* Target the bold/strong tags inside the box for highlights */
+.text-body-secondary b,
+.text-body-secondary strong {
+  background-color: var(--highlight-yellow);
+  color: #000;
+  padding: 0 4px;
+  font-weight: 800;
+}
+
+/* Bullet Points (Manual) */
+.text-body-secondary br + text {
+  display: block;
+  margin-left: 20px;
+  position: relative;
+}
+</style>
+</head>
+<body>
+        <nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <div class="container-fluid">
+    <img src="icon.png" width="100px">&nbsp &nbsp
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+      <div class="navbar-nav">
+        <a class="nav-link" aria-current="page" href="eduhome.html">Home</a>
+        <a class="nav-link active" href="courses.html">Courses</a>
+        <a class="nav-link" href="contact.html">Contact Us</a>
+      </div>
+    </div>
+  </div>
+</nav><br>
+  <h2>
+        <b>Angular JS</b> 
+    </h2>
+    <br>
+    <h4>
+        <small class="text-body-secondary">
+            AngularJS is a JavaScript-based open-source front-end framework developed by Google in 2010. It is designed to simplify the development of dynamic, single-page web applications by extending HTML with additional attributes and providing powerful data-binding and dependency injection features.
+            <br><br>
+            📘 Overview of AngularJS<br>
+            • Origin: Created by Google in 2010.<br>
+            • Purpose: To build dynamic, interactive single-page applications (SPAs).<br>
+            • Nature: JavaScript framework extending HTML with directives.<br>
+            • Influence: Inspired modern frameworks like Angular, React, and Vue.<br><br>
+
+            🔑 Key Features<br>
+            • Two-Way Data Binding: Synchronizes data between model and view automatically.<br>
+            • Directives: Extend HTML with custom attributes and reusable components.<br>
+            • Dependency Injection: Simplifies development and testing of applications.<br>
+        </small>
+    </h4>
+
+ <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>   
+</body>
+</html>

@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-Learn</title>
+    <link href="commonstyle.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+<style>/* Card Container Adjustments */
+/* The Punk Card */
+:root {
+  --bg-color: #fbff00; /* Light gray page */
+  --ink-color: #000000;
+  --accent-orange: #ff0040; /* Safety Orange */
+  --shadow-blue: #0000ff; /* Electric Blue */
+  --highlight-yellow: #f1ff00; /* Acid Yellow */
+}
+
+.card {
+  border: 4px solid #000 !important; /* Thick ink border */
+  border-radius: 5px !important; /* No rounded corners */
+  background-color: #fff;
+  box-shadow: 10px 10px 0px #00ff40; /* Hard black shadow */
+  transition: transform 0.1s ease, box-shadow 0.1s ease;
+  margin-bottom: 2rem;
+}
+
+body {
+  background-color: var(--bg-color);
+  background-image: radial-gradient(var(--ink-color) 1.2px, transparent 1px);
+  background-size: 20px 20px; /* Subtle dot-grid paper */
+  font-family: 'Helvetica Neue', Arial, sans-serif;
+  color: var(--ink-color);
+
+}
+.card:hover {
+  transform: translate(-4px, -4px); /* Lift effect */
+  box-shadow: 14px 14px 0px #ff00ff; /* Fluorescent Pink shadow on hover */
+}
+
+/* Card Image - Risograph Style */
+.card-img-top {
+  border-bottom: 4px solid #000;
+  filter:contrast(150%); /* Makes images look like photocopies */
+  border-radius: 0 !important;
+}
+
+/* Card Content */
+.card-body {
+  padding: 1.5rem;
+}
+
+.card-title {
+  font-weight: 900;
+  text-transform: uppercase;
+  background-color: #f1ff00; /* Acid Yellow highlight */
+  display: inline-block;
+  padding: 2px 8px;
+  border: 2px solid #000;
+  margin-bottom: 1rem;
+}
+
+.card-text {
+  font-family: 'Courier New', Courier, monospace; /* Typewriter feel */
+  font-weight: 600;
+  color: #000;
+}
+
+/* Punk Button */
+.btn-primary {
+  background-color: #0000ff !important; /* Electric Blue */
+  color: #fff !important;
+  border: 3px solid #000 !important;
+  border-radius: 0 !important;
+  font-weight: 800;
+  text-transform: uppercase;
+  padding: 10px 20px;
+  width: 100%;
+  box-shadow: 4px 4px 0px #000;
+}
+
+.btn-primary:hover {
+  background-color: #00ff00 !important; /* Toxic Green */
+  color: #000 !important;
+  transform: translateY(-2px);
+}</style>
+</head>
+<body>
+      <nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <div class="container-fluid">
+    <img src="icon.png" width="100px">&nbsp &nbsp
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+      <div class="navbar-nav">
+        <a class="nav-link" aria-current="page" href="eduhome.html">Home</a>
+        <a class="nav-link active" href="courses.html">Courses</a>
+        <a class="nav-link" href="contact.html">Contact Us</a>
+      </div>
+    </div>
+  </div>
+</nav>
+<div class="d-flex justify-content-evenly mt-5">
+<div class="card" style="width: 18rem;">
+  <img src="https://imgs.search.brave.com/81o2kaRx1526h5H0ebDWkdoeDOJpJwmTgtbPBGJs8nA/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pbWcu/aWNvbnM4LmNvbS9j/b2xvci8xMjAwL2Mt/cHJvZ3JhbW1pbmcu/anBn" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">C Programming</h5>
+    <p class="card-text">Powerful language for system-level programming.</p>
+    <a href="c.html" class="btn btn-primary">Learn more</a>
+  </div>
+</div>
+<div class="card" style="width: 18rem;">
+  <img src="https://imgs.search.brave.com/5FdNCy9itsP6F9S_IkHHArogE0eyLJHTETdTH_RyCXk/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9jZG4u/cGl4YWJheS5jb20v/cGhvdG8vMjAxOC8w/NS8wOC8yMS8yOC9o/dG1sNS0zMzg0MDE0/XzEyODAucG5n" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">HTML 5</h5>
+    <p class="card-text">Structure web pages with modern markup.</p>
+    <a href="html.html" class="btn btn-primary">Learn more</a>
+  </div>
+</div>
+<div class="card" style="width: 18rem;">  
+  <img src="https://imgs.search.brave.com/cVNKvKp-SQXNRI_4DGbws66voWLYNwQve1kBvn7aldk/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/ZnJlZXBuZ2xvZ29z/LmNvbS91cGxvYWRz/L2h0bWw1LWxvZ28t/cG5nL2h0bWw1LWxv/Z28tY3NzLWxvZ28t/cG5nLXRyYW5zcGFy/ZW50LXN2Zy12ZWN0/b3ItYmllLXN1cHBs/eS05LnBuZw" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">CSS 3</h5>
+    <p class="card-text">Style websites with advanced visual effects.</p>
+    <a href="css.html" class="btn btn-primary">Learn more</a>
+  </div>
+</div>
+</div>
+<div class="d-flex justify-content-evenly mt-5">
+<div class="card" style="width: 18rem;">
+  <img src="https://imgs.search.brave.com/wjz2YaCfrqKkSdwYdjSvM3Zu0IE6LjhNqRUGZNZcHFI/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9zdGF0/aWMudmVjdGVlenku/Y29tL3N5c3RlbS9y/ZXNvdXJjZXMvdGh1/bWJuYWlscy8wNDgv/MzMyLzE0NC9zbWFs/bC9weXRob24taWNv/bi10cmFuc3BhcmVu/dC1iYWNrZ3JvdW5k/LWZyZWUtcG5nLnBu/Zw" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">Python</h5>
+    <!-- Placeholder text providing a brief description to accompany the card title and fill out the card content area -->
+    <p class="card-text">High-level programming language known for its simplicity and readability.</p>
+    <a href="python.html" class="btn btn-primary">Learn more</a>
+  </div>
+</div>
+<div class="card" style="width: 18rem;">
+  <img src="https://imgs.search.brave.com/KoH1a2M2SmyxgVJzb3RW6tNO1D2Y-a46CxZpOXMhQRk/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pbWFn/ZXMuc2Vla2xvZ28u/Y29tL2xvZ28tcG5n/LzM2LzEvYy1zaGFy/cC1jLWxvZ28tcG5n/X3NlZWtsb2dvLTM2/MzI4NS5wbmc" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">C#</h5>
+    <p class="card-text">Modern object-oriented programming language developed by Microsoft.</p>
+    <a href="csharp.html" class="btn btn-primary">Learn more</a>
+  </div>
+</div>
+<div class="card" style="width: 18rem;">  
+  <img src="https://imgs.search.brave.com/ylOHyTHeCZNoFn1ccz5tdfXjUHQZwAlNaaJ6JrAAR-A/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pbWcu/aWNvbnM4LmNvbS9j/b2xvci8xMjAwL2Fu/Z3VsYXJqcy5qcGc" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">AngularJS</h5>
+    <p class="card-text">JavaScript framework for building dynamic web applications.</p>
+    <a href="angular.html" class="btn btn-primary">Learn more</a>
+  </div>
+</div>
+</div>
+<div class="d-flex justify-content-evenly mt-5">
+<div class="card" style="width: 18rem;">
+  <img src="https://imgs.search.brave.com/TDFeJgcMDMid6WEsCeE1LzHxFh83CKDmqFzUsGoNdUk/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pbWFn/ZXMuc2Vla2xvZ28u/Y29tL2xvZ28tcG5n/LzI1LzEvamF2YXNj/cmlwdC1sb2dvLXBu/Z19zZWVrbG9nby0y/NTUzODcucG5n" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">JavaScript</h5>
+    <p class="card-text">Versatile language for creating interactive web experiences.</p>
+    <a href="javascript.html" class="btn btn-primary">Learn more</a>
+  </div>
+</div>
+<div class="card" style="width: 18rem;">
+  <img src="https://imgs.search.brave.com/6HxHEy5bhgQXSg7o01mOFlAKq7Vp4-xOgjqztEw4Shk/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pbWFn/ZXMuc2Vla2xvZ28u/Y29tL2xvZ28tcG5n/LzE1LzIvamF2YS1s/b2dvLXBuZ19zZWVr/bG9nby0xNTgwOTQu/cG5n" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">Java</h5>
+    <p class="card-text">Powerful language for system-level programming.</p>
+    <a href="java.html" class="btn btn-primary">Learn more</a>
+  </div>
+</div>
+<div class="card" style="width: 18rem;">  
+  <img src="https://imgs.search.brave.com/A234Bh3Sf-Q4zeu0YJmCubfSPbGI0sQxYJUFT9ezANw/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9jZG4u/aWNvbnNjb3V0LmNv/bS9pY29uL2ZyZWUv/cG5nLTI1Ni9mcmVl/LW5vZGUtanMtaWNv/bi1zdmctZG93bmxv/YWQtcG5nLTExNzQ5/MzUucG5nP2Y9d2Vi/cCZ3PTI1Ng" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">Node.js</h5>
+    <p class="card-text">Server-side JavaScript runtime environment.</p>
+    <a href="nodejs.html" class="btn btn-primary">Learn more</a>
+  </div>
+</div>
+</div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>
